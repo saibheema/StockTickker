@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.vscode/
+.venv/
+data/*.json
+data/*.csv
+data/*.parquet

@@ -1,0 +1,28 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run StockTikker",
+			"type": "shell",
+			"command": "${command:python.interpreterPath}",
+			"args": [
+				"src/main.py"
+			],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Run StockTikker UI",
+			"type": "shell",
+			"command": "${command:python.interpreterPath}",
+			"args": [
+				"-m",
+				"streamlit",
+				"run",
+				"src/app.py"
+			],
+			"isBackground": true,
+			"group": "test"
+		}
+	]
+}

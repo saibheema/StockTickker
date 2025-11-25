@@ -1,0 +1,2 @@
+Ticker,Prediction_Date,Target_Date,Predicted_Class,Confidence,Actual_Return,Actual_Class,Correct
+AAPL,2025-10-30,2025-11-06,0,0.5237512,-0.006005882973974582,0.0,True

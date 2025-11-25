@@ -1,0 +1,37 @@
+{
+    "NVDA": {
+        "use_fib": true,
+        "use_fundamental": false,
+        "use_patterns": true,
+        "use_derivatives": false,
+        "use_tech": true
+    },
+    "TSLA": {
+        "use_fib": true,
+        "use_fundamental": false,
+        "use_patterns": false,
+        "use_derivatives": false,
+        "use_tech": false
+    },
+    "AAPL": {
+        "use_fib": true,
+        "use_fundamental": true,
+        "use_patterns": true,
+        "use_derivatives": true,
+        "use_tech": false
+    },
+    "SOFI": {
+        "use_fib": true,
+        "use_fundamental": false,
+        "use_patterns": false,
+        "use_derivatives": false,
+        "use_tech": false
+    },
+    "AMD": {
+        "use_fib": true,
+        "use_fundamental": false,
+        "use_patterns": false,
+        "use_derivatives": false,
+        "use_tech": false
+    }
+}

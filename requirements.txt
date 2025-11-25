@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+yfinance
+matplotlib
+pandas-ta
+xgboost
+shap
+pandas_datareader
+pyarrow
+vaderSentiment
+requests
+python-dotenv
+streamlit
+plotly
+ta
